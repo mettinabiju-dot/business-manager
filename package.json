@@ -1,0 +1,14 @@
+{
+  "name": "business-manager",
+  "version": "1.0.0",
+  "description": "Centralized small-business management: invoices, expenses, customers, payments, reports and inventory.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "license": "MIT"
+}

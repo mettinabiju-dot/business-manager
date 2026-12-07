@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Business Manager</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6fed'/%3E%3Cpath d='M8 22V10m5 12V14m5 8V8m5 14v-6' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="auth-root" hidden></div>
+  <div class="app" id="app" hidden>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <span class="logo">&#9638;</span>
+        <div><strong id="brand-name">Business Manager</strong><small>All-in-one workspace</small></div>
+      </div>
+      <nav id="nav">
+        <a href="#/dashboard" data-route="dashboard"><i>&#9632;</i> Dashboard</a>
+        <a href="#/invoices" data-route="invoices"><i>&#9636;</i> Invoices</a>
+        <a href="#/expenses" data-route="expenses"><i>&#9660;</i> Expenses</a>
+        <a href="#/customers" data-route="customers"><i>&#9679;</i> Customers</a>
+        <a href="#/payments" data-route="payments"><i>&#9650;</i> Payments</a>
+        <a href="#/inventory" data-route="inventory"><i>&#9641;</i> Inventory</a>
+        <a href="#/reports" data-route="reports"><i>&#9619;</i> Reports</a>
+      </nav>
+      <div class="user-box">
+        <div class="user-line"><span class="avatar" id="user-avatar"></span><div><strong id="user-name"></strong><small id="user-role"></small></div></div>
+        <div class="user-actions">
+          <button class="btn ghost sm side-btn" id="settings-btn" hidden>&#9881; Settings</button>
+          <button class="btn ghost sm side-btn" id="account-btn">Account</button>
+          <button class="btn ghost sm side-btn" id="logout-btn">Log out</button>
+        </div>
+      </div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menu-btn" aria-label="Menu">&#9776;</button>
+        <span id="page-title"></span>
+      </header>
+      <main id="view" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
